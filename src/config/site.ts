@@ -4,7 +4,7 @@
  */
 
 export const site = {
-  brand: "Horodenko Soluções",
+  brand: "HRK Soluções",
   owner: "Leonardo Horodenko Ferreira",
   firstName: "Leonardo",
   role: "Desenvolvedor fullstack",
