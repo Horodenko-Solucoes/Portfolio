@@ -45,7 +45,7 @@ export function Footer() {
             </li>
           </ul>
           <p className="text-sm text-soft">
-            © <CurrentYear /> {site.brand}
+            © <CurrentYear /> {site.brand} · {site.owner}
           </p>
         </div>
       </div>

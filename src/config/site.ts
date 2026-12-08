@@ -10,8 +10,10 @@ export const site = {
   role: "Desenvolvedor fullstack",
   /** Domínio oficial. É usado no canonical, no sitemap, no robots e no Open Graph. */
   url: "https://www.hrksolucoes.com.br",
+  /** Título da aba e do resultado no Google: marca + nome completo. */
+  title: "HRK Soluções | Leonardo Horodenko Ferreira, desenvolvedor fullstack",
   description:
-    "Desenvolvimento de sites, sistemas web, automações, aplicativos e integrações com IA sob medida para o seu negócio.",
+    "HRK Soluções, de Leonardo Horodenko Ferreira: desenvolvimento de sites, sistemas web, automações, aplicativos e integrações com IA sob medida para o seu negócio.",
   location: "Brasil, atendimento 100% remoto",
   responseTime: "Respondo em até 1 dia útil.",
 
