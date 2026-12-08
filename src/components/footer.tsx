@@ -22,6 +22,16 @@ export function Footer() {
             </li>
             <li>
               <a
+                href={site.contact.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-fg"
+              >
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a
                 href={site.contact.github}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -45,7 +55,7 @@ export function Footer() {
             </li>
           </ul>
           <p className="text-sm text-soft">
-            © <CurrentYear /> {site.brand}
+            © <CurrentYear /> {site.brand} · {site.owner}
           </p>
         </div>
       </div>

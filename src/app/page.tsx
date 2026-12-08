@@ -7,19 +7,53 @@ import { Header } from "@/components/header";
 import { About, Faq, Projects, Services, StackMarquee, Steps } from "@/components/sections";
 import { faq, services, site } from "@/config/site";
 
+const ids = {
+  website: `${site.url}/#website`,
+  business: `${site.url}/#empresa`,
+  person: `${site.url}/#leonardo`,
+};
+
+const profiles = [site.contact.instagram, site.contact.linkedin, site.contact.github];
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      name: site.brand,
+      "@type": "WebSite",
+      "@id": ids.website,
       url: site.url,
+      name: site.brand,
+      alternateName: [...site.brandAlternates],
+      inLanguage: "pt-BR",
+      publisher: { "@id": ids.business },
+    },
+    {
+      "@type": "Person",
+      "@id": ids.person,
+      name: site.owner,
+      alternateName: "Leonardo Horodenko",
+      givenName: "Leonardo",
+      familyName: "Horodenko Ferreira",
+      jobTitle: site.role,
+      url: site.url,
+      email: site.contact.email,
+      worksFor: { "@id": ids.business },
+      sameAs: profiles,
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": ids.business,
+      name: site.brand,
+      alternateName: [...site.brandAlternates],
+      url: site.url,
+      logo: `${site.url}/icon.svg`,
+      image: `${site.url}/opengraph-image`,
       description: site.description,
       email: site.contact.email,
       telephone: `+${site.contact.whatsapp}`,
       areaServed: "BR",
-      founder: { "@type": "Person", name: site.owner, jobTitle: site.role },
-      sameAs: [site.contact.linkedin, site.contact.github],
+      founder: { "@id": ids.person },
+      sameAs: profiles,
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Serviços",

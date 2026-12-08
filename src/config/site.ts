@@ -5,12 +5,17 @@
 
 export const site = {
   brand: "HRK Soluções",
+  /** Outras formas como as pessoas buscam a marca (usadas nos dados estruturados). */
+  brandAlternates: ["HRK Solucoes", "HRK", "Horodenko Soluções"],
   owner: "Leonardo Horodenko Ferreira",
   firstName: "Leonardo",
   role: "Desenvolvedor fullstack",
-  url: "https://horodenkosolucoes.com.br", // TODO: domínio final (usado em SEO e sitemap)
+  /** Domínio oficial. É usado no canonical, no sitemap, no robots e no Open Graph. */
+  url: "https://www.hrksolucoes.com.br",
+  /** Título da aba e do resultado no Google: marca + nome completo. */
+  title: "HRK Soluções | Leonardo Horodenko Ferreira, desenvolvedor fullstack",
   description:
-    "Desenvolvimento de sites, sistemas web, automações, aplicativos e integrações com IA sob medida para o seu negócio.",
+    "HRK Soluções, de Leonardo Horodenko Ferreira: desenvolvimento de sites, sistemas web, automações, aplicativos e integrações com IA sob medida para o seu negócio.",
   location: "Brasil, atendimento 100% remoto",
   responseTime: "Respondo em até 1 dia útil.",
 
@@ -20,6 +25,7 @@ export const site = {
     email: "horodenkosolucoes@gmail.com",
     linkedin: "https://www.linkedin.com/in/leonardo-horodenko/",
     github: "https://github.com/DevHorodenko",
+    instagram: "https://www.instagram.com/hrksolucoes/",
   },
 } as const;
 

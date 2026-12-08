@@ -106,8 +106,9 @@ export function BriefingHero() {
             id="hero-title"
             className="rise max-w-xl text-lg leading-snug text-pretty text-soft md:text-xl"
           >
-            Sites, sistemas, automações, aplicativos e IA sob medida para o seu
-            negócio. Monte o pedido e mande direto pra mim.
+            <span className="text-fg">{site.brand}</span>: sites, sistemas,
+            automações, aplicativos e IA sob medida para o seu negócio. Monte o
+            pedido e mande direto pra mim.
           </h1>
 
           <p
