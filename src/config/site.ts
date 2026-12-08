@@ -8,7 +8,8 @@ export const site = {
   owner: "Leonardo Horodenko Ferreira",
   firstName: "Leonardo",
   role: "Desenvolvedor fullstack",
-  url: "https://horodenkosolucoes.com.br", // TODO: domínio final (usado em SEO e sitemap)
+  /** Domínio oficial. É usado no canonical, no sitemap, no robots e no Open Graph. */
+  url: "https://www.hrksolucoes.com.br",
   description:
     "Desenvolvimento de sites, sistemas web, automações, aplicativos e integrações com IA sob medida para o seu negócio.",
   location: "Brasil, atendimento 100% remoto",
