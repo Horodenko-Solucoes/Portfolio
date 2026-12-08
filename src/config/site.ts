@@ -5,6 +5,8 @@
 
 export const site = {
   brand: "HRK Soluções",
+  /** Outras formas como as pessoas buscam a marca (usadas nos dados estruturados). */
+  brandAlternates: ["HRK Solucoes", "HRK", "Horodenko Soluções"],
   owner: "Leonardo Horodenko Ferreira",
   firstName: "Leonardo",
   role: "Desenvolvedor fullstack",
@@ -23,6 +25,7 @@ export const site = {
     email: "horodenkosolucoes@gmail.com",
     linkedin: "https://www.linkedin.com/in/leonardo-horodenko/",
     github: "https://github.com/DevHorodenko",
+    instagram: "https://www.instagram.com/hrksolucoes/",
   },
 } as const;
 
